@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-backgammon.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-backgammon",
+  "package_name": "ovos-skill-backgammon",
+  "pip_spec": "ovos-skill-backgammon",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Backgammon",
+  "description": "Le backgammon contre Emkay, à la voix. Les flèches sont numérotées de 1 à 24 depuis ton côté, alors un coup, c'est juste \"13 à 7\" - \"barre à 22\", \"6 sortie\". Dis lance, ou les nombres de tes propres dés. Emkay lance ses dés et dit ses coups avec les mêmes nombres - joue à l'écran ou sur ton propre plateau. Dis \"joue au backgammon\".",
+  "examples": [
+    "joue au backgammon",
+    "lance",
+    "13 à 7",
+    "barre à 22",
+    "6 sortie",
+    "combien de points",
+    "annule",
+    "joue au backgammon avec de vrais dés",
+    "montre les règles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png"
+}

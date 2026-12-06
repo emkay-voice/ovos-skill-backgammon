@@ -1,0 +1,203 @@
+{
+ "lang": "nl",
+ "title": "Backgammon",
+ "names": [
+  "backgammon",
+  "een potje backgammon",
+  "triktrak"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "emkay_first": [
+  "jij begint",
+  "begin jij maar",
+  "emkay begint"
+ ],
+ "real_dice": [
+  "met echte dobbelstenen",
+  "echte dobbelstenen",
+  "mijn eigen dobbelstenen"
+ ],
+ "screen_dice": [
+  "met dobbelstenen op het scherm",
+  "op het scherm",
+  "jij gooit voor mij"
+ ],
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik zeggen"
+ ],
+ "status_q": [
+  "stand",
+  "hoeveel ogen",
+  "status",
+  "hoe sta ik ervoor",
+  "pipcount"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wat deed je",
+  "wat was je zet",
+  "jouw zet"
+ ],
+ "hint": [
+  "een tip",
+  "geef me een tip",
+  "help me",
+  "wat moet ik zetten",
+  "stel een zet voor"
+ ],
+ "undo": [
+  "terug",
+  "neem dat terug",
+  "ongedaan maken"
+ ],
+ "roll": [
+  "gooi",
+  "gooi de dobbelstenen",
+  "gooi voor mij",
+  "werp",
+  "mijn beurt"
+ ],
+ "bar": [
+  "bar",
+  "de bar",
+  "van de bar"
+ ],
+ "off": [
+  "eraf",
+  "uit",
+  "afspelen"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "De punten zijn vanaf jouw kant genummerd van 1 tot 24. Jouw witte stenen gaan van 24 omlaag naar 1 en eraf; die van Emkay, rood, de andere kant op. Zeg een zet als van en naar: 13 naar 7.",
+  "Gooi twee dobbelstenen en zet een steen zoveel als elke steen aangeeft - of één steen allebei. Een dubbele speel je vier keer. Gebruik beide dobbelstenen als dat kan.",
+  "Een punt met twee of meer stenen van Emkay is dicht. Een losse steen kan geslagen worden: hij gaat op de bar en moet weer binnenkomen - bar naar 22 - voor er iets anders zet.",
+  "Staan al je stenen in je thuisbord, punten 1 tot 6, dan speel je ze eraf: 6 eraf. Wie het eerst alle vijftien eraf heeft, wint - een gammon als de ander er geen af heeft.",
+  "Zeg gooi, of de twee getallen van echte dobbelstenen. Op een echt bord: zet de stenen van Emkay zoals hij zegt. Zeg terug om de zetten van deze beurt terug te nemen."
+ ],
+ "say": {
+  "intro": "Welkom bij Backgammon!",
+  "welcome_back": "Welkom terug bij Backgammon.",
+  "bye": "Het spel is bewaard. Zeg speel backgammon om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "geen",
+  "intro_rules": "Jij speelt wit, ik speel rood. De punten zijn vanaf jouw kant genummerd van 1 tot 24: jouw stenen gaan omlaag naar 1 en eraf, de mijne omhoog. Zeg gooi, en een zet als van en naar - 13 naar 7. Speel je op een echt bord? Zet dan mijn stenen zoals ik zeg.",
+  "intro_real": "Jij speelt wit met je eigen dobbelstenen, ik speel rood en gooi de mijne op het scherm. De punten zijn vanaf jouw kant genummerd van 1 tot 24. Gooi, zeg me de twee getallen, en zeg een zet als van en naar - 13 naar 7. Zet mijn stenen zoals ik zeg.",
+  "i_start": "Ik begin.",
+  "your_roll": "Jij gooit - zeg gooi.",
+  "your_roll_real": "Jij gooit - gooi je dobbelstenen en zeg me de getallen.",
+  "your_move": "Jouw zet - nog {dice}.",
+  "you_rolled": "Je gooide {dice}.",
+  "i_roll": "Ik gooi {dice}:",
+  "i_rolled": "Ik gooide {dice}:",
+  "dice_pair": "{a} en {b}",
+  "doubles": "dubbel {a}",
+  "move": "{frm} naar {to}",
+  "the_bar": "de bar",
+  "off": "eraf",
+  "you_hit": "Je slaat me op {point} - mijn steen gaat op de bar.",
+  "i_hit": "Ik sla je op {point} - zet je steen op de bar.",
+  "you_cannot": "Je kunt niet zetten.",
+  "i_cannot": "Ik kan niet zetten.",
+  "status": "Jij hebt nog {you} ogen te gaan, ik {me}.",
+  "borne_off": "Eraf: jij {you}, ik {me}.",
+  "say_roll": "Zeg gooi.",
+  "say_roll_real": "Gooi je dobbelstenen en zeg me de twee getallen, bijvoorbeeld 6 en 4.",
+  "two_dice": "Ik heb beide dobbelstenen nodig - zeg me de twee getallen.",
+  "say_move": "Zeg een zet als van en naar, bijvoorbeeld 13 naar 7 - of bar naar 22, of 6 eraf.",
+  "cannot_from": "Geen steen van jou op {frm} kan zetten.",
+  "can_go": "Van {frm} kun je naar {to}.",
+  "bar_first": "Je hebt een steen op de bar - breng die eerst binnen: bar naar een punt.",
+  "no_checker": "Je hebt geen steen op {frm}.",
+  "illegal": "{frm} naar {to} past niet bij wat er nog te spelen is: {dice}.",
+  "hint": "Probeer {moves}.",
+  "undone": "Je zetten van deze beurt zijn teruggenomen.",
+  "nothing_to_undo": "Er is niets terug te nemen.",
+  "you_win": "Alle vijftien eraf - jij wint! Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "you_win_gammon": "Alle vijftien eraf voordat ik er een af had - een gammon! Jij wint! Zeg nieuw spel voor nog een.",
+  "i_win": "Alle vijftien eraf - ik win. Goed spel! Zeg nieuw spel voor nog een.",
+  "i_win_gammon": "Alle vijftien eraf voordat jij er een af had - een gammon voor mij. Zeg nieuw spel voor nog een.",
+  "help": "Zeg gooi, en dan elke zet als van en naar - 13 naar 7, bar naar 22, 6 eraf. Zeg een punt alleen om te horen waar het heen kan. Vraag naar de ogen, een tip of mijn zet; zeg terug om deze beurt terug te nemen.",
+  "help_real": "Gooi je dobbelstenen en zeg me de twee getallen - 6 en 4 - en dan elke zet als van en naar - 13 naar 7, bar naar 22, 6 eraf. Vraag naar de ogen, een tip of mijn zet; zeg terug om deze beurt terug te nemen."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "your_roll": "Jij gooit",
+  "your_move": "Jouw zet",
+  "off_n": "eraf: {n}",
+  "won": "Jij wint!",
+  "lost": "Emkay wint"
+ },
+ "store": {
+  "name": "Backgammon",
+  "description": "Backgammon tegen Emkay met je stem. De punten zijn vanaf jouw kant genummerd van 1 tot 24, dus een zet is gewoon \"13 naar 7\" - \"bar naar 22\", \"6 eraf\". Zeg gooi, of de getallen van je eigen dobbelstenen. Emkay gooit zelf en zegt zijn zetten met dezelfde getallen - speel op het scherm of op je eigen bord. Zeg \"speel backgammon\".",
+  "examples": [
+   "speel backgammon",
+   "gooi",
+   "13 naar 7",
+   "bar naar 22",
+   "6 eraf",
+   "hoeveel ogen",
+   "terug",
+   "speel backgammon met echte dobbelstenen",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Backgammon",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "pips": "Ogen te gaan (jij – Emkay)",
+  "dice_kind": "Dobbelstenen"
+ },
+ "cp_dice": {
+  "label": "Jouw dobbelstenen",
+  "screen": "Op het scherm",
+  "real": "Echte dobbelstenen - je zegt het tegen Emkay"
+ }
+}

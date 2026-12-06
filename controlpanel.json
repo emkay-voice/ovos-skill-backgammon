@@ -1,0 +1,116 @@
+{
+ "controlpanel": 1,
+ "id": "backgammon",
+ "title": "backgammon.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.backgammon.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "backgammon.intro"
+  },
+  {
+   "type": "text",
+   "text": "backgammon.rules"
+  },
+  {
+   "type": "status",
+   "heading": "backgammon.game",
+   "query": "ovos.backgammon.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "backgammon.none",
+     "when": "!saved"
+    },
+    {
+     "text": "backgammon.playing",
+     "when": "playing"
+    },
+    {
+     "label": "backgammon.pips",
+     "value": "{pips}",
+     "when": "saved"
+    },
+    {
+     "label": "backgammon.dice_kind",
+     "value": "{dice_kind}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "backgammon.play",
+     "send": "ovos.backgammon.start",
+     "done": "backgammon.started",
+     "when": "!playing"
+    },
+    {
+     "label": "backgammon.reset",
+     "send": "ovos.backgammon.reset",
+     "done": "backgammon.was_reset",
+     "when": "saved",
+     "confirm": "backgammon.confirm_reset"
+    },
+    {
+     "label": "backgammon.stop",
+     "send": "ovos.backgammon.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "backgammon.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "backgammon.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "backgammon.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "backgammon.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "backgammon.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "backgammon.layout_landscape"
+      }
+     ]
+    },
+    {
+     "name": "dice",
+     "label": "backgammon.dice_label",
+     "type": "select",
+     "default": "screen",
+     "options": [
+      {
+       "value": "screen",
+       "label": "backgammon.dice_screen"
+      },
+      {
+       "value": "real",
+       "label": "backgammon.dice_real"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

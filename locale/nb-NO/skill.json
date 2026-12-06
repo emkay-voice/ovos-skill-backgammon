@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-backgammon.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-backgammon",
+  "package_name": "ovos-skill-backgammon",
+  "pip_spec": "ovos-skill-backgammon",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Backgammon",
+  "description": "Backgammon mot Emkay med stemmen. Feltene har numrene 1 til 24 fra din side, så et trekk er bare \"13 til 7\" - \"baren til 22\", \"6 ut\". Si kast, eller tallene på dine egne terninger. Emkay kaster sine egne terninger og sier trekkene sine med de samme tallene - spill på skjermen eller på ditt eget brett. Si \"spill backgammon\".",
+  "examples": [
+    "spill backgammon",
+    "kast",
+    "13 til 7",
+    "baren til 22",
+    "6 ut",
+    "hvor mange øyne",
+    "angre",
+    "spill backgammon med ekte terninger",
+    "vis reglene"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png"
+}

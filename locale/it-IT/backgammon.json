@@ -1,0 +1,200 @@
+{
+ "lang": "it",
+ "title": "Backgammon",
+ "names": [
+  "backgammon",
+  "una partita a backgammon",
+  "tavola reale"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "emkay_first": [
+  "comincia tu",
+  "inizia tu",
+  "emkay comincia"
+ ],
+ "real_dice": [
+  "con dadi veri",
+  "dadi veri",
+  "i miei dadi"
+ ],
+ "screen_dice": [
+  "con i dadi sullo schermo",
+  "sullo schermo",
+  "tira tu per me"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo dire"
+ ],
+ "status_q": [
+  "punteggio",
+  "quanti punti",
+  "stato",
+  "come sto andando",
+  "conta dei punti"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "cosa hai fatto",
+  "qual era la tua mossa",
+  "la tua mossa"
+ ],
+ "hint": [
+  "un suggerimento",
+  "dammi un suggerimento",
+  "aiutami",
+  "cosa muovo",
+  "suggerisci una mossa"
+ ],
+ "undo": [
+  "annulla",
+  "indietro"
+ ],
+ "roll": [
+  "tira",
+  "tira i dadi",
+  "tira per me",
+  "lancia",
+  "tocca a me"
+ ],
+ "bar": [
+  "barra",
+  "la barra",
+  "dalla barra"
+ ],
+ "off": [
+  "fuori",
+  "esci",
+  "porta fuori"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Le punte sono numerate da 1 a 24 dal tuo lato. Le tue pedine bianche vanno da 24 giù fino a 1 e fuori; le rosse di Emkay al contrario. Di' una mossa come da e a: 13 a 7.",
+  "Tira due dadi e muovi una pedina del numero di ogni dado - o una sola pedina entrambi. Un doppio si gioca quattro volte. Usa entrambi i dadi se puoi.",
+  "Una punta con due o più pedine di Emkay è chiusa. Una pedina sola può essere colpita: va sulla barra e deve rientrare - barra a 22 - prima di ogni altra mossa.",
+  "Quando tutte le tue pedine sono nella tua casa, punte da 1 a 6, portale fuori: 6 fuori. Il primo con tutte e quindici fuori vince - un gammon se l'altro non ne ha portata fuori nessuna.",
+  "Di' tira, o i due numeri di dadi veri. Su un tavoliere vero: muovi le pedine di Emkay come dice. Di' annulla per riprendere le mosse di questo turno."
+ ],
+ "say": {
+  "intro": "Benvenuto a Backgammon!",
+  "welcome_back": "Bentornato a Backgammon.",
+  "bye": "La partita è salvata. Di' gioca a backgammon per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuno",
+  "intro_rules": "Tu giochi il bianco, io il rosso. Le punte sono numerate da 1 a 24 dal tuo lato: le tue pedine scendono verso 1 ed escono, le mie salgono. Di' tira, e una mossa come da e a - 13 a 7. Giochi su un tavoliere vero? Allora muovi le mie pedine come dico io.",
+  "intro_real": "Tu giochi il bianco con i tuoi dadi, io il rosso e tiro i miei sullo schermo. Le punte sono numerate da 1 a 24 dal tuo lato. Tira, dimmi i due numeri, e di' una mossa come da e a - 13 a 7. Muovi le mie pedine come dico io.",
+  "i_start": "Comincio io.",
+  "your_roll": "Tocca a te tirare - di' tira.",
+  "your_roll_real": "Tocca a te tirare - tira i tuoi dadi e dimmi i numeri.",
+  "your_move": "Tocca a te muovere - restano {dice}.",
+  "you_rolled": "Hai fatto {dice}.",
+  "i_roll": "Tiro {dice}:",
+  "i_rolled": "Ho fatto {dice}:",
+  "dice_pair": "{a} e {b}",
+  "doubles": "doppio {a}",
+  "move": "{frm} a {to}",
+  "the_bar": "la barra",
+  "off": "fuori",
+  "you_hit": "Mi colpisci sul {point} - la mia pedina va sulla barra.",
+  "i_hit": "Ti colpisco sul {point} - metti la tua pedina sulla barra.",
+  "you_cannot": "Non puoi muovere.",
+  "i_cannot": "Non posso muovere.",
+  "status": "Ti restano {you} punti, a me {me}.",
+  "borne_off": "Fuori: tu {you}, io {me}.",
+  "say_roll": "Di' tira.",
+  "say_roll_real": "Tira i tuoi dadi e dimmi i due numeri, per esempio 6 e 4.",
+  "two_dice": "Mi servono entrambi i dadi - dimmi i due numeri.",
+  "say_move": "Di' una mossa come da e a, per esempio 13 a 7 - o barra a 22, o 6 fuori.",
+  "cannot_from": "Nessuna tua pedina sul {frm} può muovere.",
+  "can_go": "Dal {frm} puoi andare a {to}.",
+  "bar_first": "Hai una pedina sulla barra - falla rientrare prima: barra a una punta.",
+  "no_checker": "Non hai pedine sul {frm}.",
+  "illegal": "{frm} a {to} non va con quello che resta da giocare: {dice}.",
+  "hint": "Prova {moves}.",
+  "undone": "Le tue mosse di questo turno sono riprese.",
+  "nothing_to_undo": "Non c'è niente da riprendere.",
+  "you_win": "Tutte e quindici fuori - vinci tu! Ben giocato! Di' nuova partita per un'altra.",
+  "you_win_gammon": "Tutte e quindici fuori prima che io ne portassi fuori una - un gammon! Vinci tu! Di' nuova partita per un'altra.",
+  "i_win": "Tutte e quindici fuori - vinco io. Bella partita! Di' nuova partita per un'altra.",
+  "i_win_gammon": "Tutte e quindici fuori prima che tu ne portassi fuori una - un gammon per me. Di' nuova partita per un'altra.",
+  "help": "Di' tira, poi ogni mossa come da e a - 13 a 7, barra a 22, 6 fuori. Di' una punta da sola per sapere dove può andare. Chiedi la conta dei punti, un suggerimento o la mia mossa; di' annulla per riprendere questo turno.",
+  "help_real": "Tira i tuoi dadi e dimmi i due numeri - 6 e 4 - poi ogni mossa come da e a - 13 a 7, barra a 22, 6 fuori. Chiedi la conta dei punti, un suggerimento o la mia mossa; di' annulla per riprendere questo turno."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_roll": "Tocca a te tirare",
+  "your_move": "Tocca a te muovere",
+  "off_n": "fuori: {n}",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto"
+ },
+ "store": {
+  "name": "Backgammon",
+  "description": "Backgammon contro Emkay con la voce. Le punte sono numerate da 1 a 24 dal tuo lato, quindi una mossa è solo \"13 a 7\" - \"barra a 22\", \"6 fuori\". Di' tira, o i numeri dei tuoi dadi. Emkay tira i suoi dadi e dice le sue mosse con gli stessi numeri - gioca sullo schermo o sul tuo tavoliere. Di' \"gioca a backgammon\".",
+  "examples": [
+   "gioca a backgammon",
+   "tira",
+   "13 a 7",
+   "barra a 22",
+   "6 fuori",
+   "quanti punti",
+   "annulla",
+   "gioca a backgammon con dadi veri",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Backgammon",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "pips": "Punti rimasti (tu – Emkay)",
+  "dice_kind": "Dadi"
+ },
+ "cp_dice": {
+  "label": "I tuoi dadi",
+  "screen": "Sullo schermo",
+  "real": "Dadi veri - lo dici a Emkay"
+ }
+}

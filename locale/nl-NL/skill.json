@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-backgammon.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-backgammon",
+  "package_name": "ovos-skill-backgammon",
+  "pip_spec": "ovos-skill-backgammon",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Backgammon",
+  "description": "Backgammon tegen Emkay met je stem. De punten zijn vanaf jouw kant genummerd van 1 tot 24, dus een zet is gewoon \"13 naar 7\" - \"bar naar 22\", \"6 eraf\". Zeg gooi, of de getallen van je eigen dobbelstenen. Emkay gooit zelf en zegt zijn zetten met dezelfde getallen - speel op het scherm of op je eigen bord. Zeg \"speel backgammon\".",
+  "examples": [
+    "speel backgammon",
+    "gooi",
+    "13 naar 7",
+    "bar naar 22",
+    "6 eraf",
+    "hoeveel ogen",
+    "terug",
+    "speel backgammon met echte dobbelstenen",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png"
+}

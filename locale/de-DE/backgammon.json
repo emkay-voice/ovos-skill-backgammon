@@ -1,0 +1,204 @@
+{
+ "lang": "de",
+ "title": "Backgammon",
+ "names": [
+  "backgammon",
+  "eine partie backgammon",
+  "puff"
+ ],
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "emkay_first": [
+  "du fängst an",
+  "du beginnst",
+  "emkay fängt an"
+ ],
+ "real_dice": [
+  "mit echten würfeln",
+  "echte würfel",
+  "meine eigenen würfel"
+ ],
+ "screen_dice": [
+  "mit würfeln auf dem bildschirm",
+  "auf dem bildschirm",
+  "du würfelst für mich"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich sagen"
+ ],
+ "status_q": [
+  "spielstand",
+  "wie viele augen",
+  "status",
+  "wie stehe ich",
+  "augenzahl"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "was hast du gemacht",
+  "was war dein zug",
+  "dein zug"
+ ],
+ "hint": [
+  "ein tipp",
+  "gib mir einen tipp",
+  "hilf mir",
+  "was soll ich ziehen",
+  "schlag einen zug vor"
+ ],
+ "undo": [
+  "zurück",
+  "nimm das zurück",
+  "rückgängig"
+ ],
+ "roll": [
+  "würfeln",
+  "würfle",
+  "würfle für mich",
+  "wirf",
+  "ich bin dran"
+ ],
+ "bar": [
+  "bar",
+  "die bar",
+  "von der bar"
+ ],
+ "off": [
+  "raus",
+  "hinaus",
+  "ab",
+  "auswürfeln"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Die Zungen sind von deiner Seite aus von 1 bis 24 nummeriert. Deine weißen Steine ziehen von 24 hinunter bis 1 und hinaus; Emkays rote in die andere Richtung. Sag einen Zug als von und nach: 13 nach 7.",
+  "Wirf zwei Würfel und zieh einen Stein so weit, wie jeder Würfel zeigt - oder einen Stein beide. Ein Pasch wird viermal gespielt. Benutze beide Würfel, wenn du kannst.",
+  "Eine Zunge mit zwei oder mehr von Emkays Steinen ist gesperrt. Ein einzelner Stein kann geschlagen werden: er kommt auf die Bar und muss wieder herein - Bar nach 22 - bevor etwas anderes zieht.",
+  "Sind alle deine Steine in deinem Heimfeld, Zungen 1 bis 6, würfelst du sie hinaus: 6 raus. Wer zuerst alle fünfzehn draußen hat, gewinnt - ein Gammon, wenn der andere keinen draußen hat.",
+  "Sag würfeln, oder die zwei Zahlen echter Würfel. Auf einem echten Brett: zieh Emkays Steine, wie es sagt. Sag zurück, um die Züge dieser Runde zurückzunehmen."
+ ],
+ "say": {
+  "intro": "Willkommen bei Backgammon!",
+  "welcome_back": "Willkommen zurück bei Backgammon.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Backgammon, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "none": "keine",
+  "intro_rules": "Du spielst Weiß, ich spiele Rot. Die Zungen sind von deiner Seite aus von 1 bis 24 nummeriert: deine Steine ziehen hinunter bis 1 und hinaus, meine hinauf. Sag würfeln, und einen Zug als von und nach - 13 nach 7. Spielst du auf einem echten Brett? Dann zieh meine Steine, wie ich es sage.",
+  "intro_real": "Du spielst Weiß mit deinen eigenen Würfeln, ich spiele Rot und würfle auf dem Bildschirm. Die Zungen sind von deiner Seite aus von 1 bis 24 nummeriert. Würfle, sag mir die zwei Zahlen, und sag einen Zug als von und nach - 13 nach 7. Zieh meine Steine, wie ich es sage.",
+  "i_start": "Ich fange an.",
+  "your_roll": "Du würfelst - sag würfeln.",
+  "your_roll_real": "Du würfelst - würfle und sag mir die Zahlen.",
+  "your_move": "Du ziehst - noch {dice}.",
+  "you_rolled": "Du hast {dice} gewürfelt.",
+  "i_roll": "Ich würfle {dice}:",
+  "i_rolled": "Ich habe {dice} gewürfelt:",
+  "dice_pair": "{a} und {b}",
+  "doubles": "Pasch {a}",
+  "move": "{frm} nach {to}",
+  "the_bar": "die Bar",
+  "off": "raus",
+  "you_hit": "Du schlägst mich auf {point} - mein Stein kommt auf die Bar.",
+  "i_hit": "Ich schlage dich auf {point} - setz deinen Stein auf die Bar.",
+  "you_cannot": "Du kannst nicht ziehen.",
+  "i_cannot": "Ich kann nicht ziehen.",
+  "status": "Du hast noch {you} Augen, ich habe {me}.",
+  "borne_off": "Draußen: du {you}, ich {me}.",
+  "say_roll": "Sag würfeln.",
+  "say_roll_real": "Würfle und sag mir die zwei Zahlen, zum Beispiel 6 und 4.",
+  "two_dice": "Ich brauche beide Würfel - sag mir die zwei Zahlen.",
+  "say_move": "Sag einen Zug als von und nach, zum Beispiel 13 nach 7 - oder Bar nach 22, oder 6 raus.",
+  "cannot_from": "Kein Stein von dir auf {frm} kann ziehen.",
+  "can_go": "Von {frm} kannst du nach {to}.",
+  "bar_first": "Du hast einen Stein auf der Bar - bring ihn zuerst herein: Bar nach einer Zunge.",
+  "no_checker": "Du hast keinen Stein auf {frm}.",
+  "illegal": "{frm} nach {to} passt nicht zu dem, was noch zu spielen ist: {dice}.",
+  "hint": "Versuch {moves}.",
+  "undone": "Deine Züge dieser Runde sind zurückgenommen.",
+  "nothing_to_undo": "Es gibt nichts zurückzunehmen.",
+  "you_win": "Alle fünfzehn draußen - du gewinnst! Gut gespielt! Sag neues Spiel für noch eins.",
+  "you_win_gammon": "Alle fünfzehn draußen, bevor ich einen hatte - ein Gammon! Du gewinnst! Sag neues Spiel für noch eins.",
+  "i_win": "Alle fünfzehn draußen - ich gewinne. Gutes Spiel! Sag neues Spiel für noch eins.",
+  "i_win_gammon": "Alle fünfzehn draußen, bevor du einen hattest - ein Gammon für mich. Sag neues Spiel für noch eins.",
+  "help": "Sag würfeln, dann jeden Zug als von und nach - 13 nach 7, Bar nach 22, 6 raus. Sag eine Zunge allein, um zu hören, wohin sie kann. Frag nach der Augenzahl, einem Tipp oder meinem Zug; sag zurück, um diese Runde zurückzunehmen.",
+  "help_real": "Würfle und sag mir die zwei Zahlen - 6 und 4 - dann jeden Zug als von und nach - 13 nach 7, Bar nach 22, 6 raus. Frag nach der Augenzahl, einem Tipp oder meinem Zug; sag zurück, um diese Runde zurückzunehmen."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_roll": "Du würfelst",
+  "your_move": "Du ziehst",
+  "off_n": "draußen: {n}",
+  "won": "Du hast gewonnen!",
+  "lost": "Emkay hat gewonnen"
+ },
+ "store": {
+  "name": "Backgammon",
+  "description": "Backgammon gegen Emkay per Stimme. Die Zungen sind von deiner Seite aus von 1 bis 24 nummeriert, also ist ein Zug einfach \"13 nach 7\" - \"Bar nach 22\", \"6 raus\". Sag würfeln, oder die Zahlen deiner eigenen Würfel. Emkay würfelt selbst und sagt seine Züge mit denselben Zahlen - spiel auf dem Bildschirm oder auf deinem eigenen Brett. Sag \"spiele Backgammon\".",
+  "examples": [
+   "spiele Backgammon",
+   "würfeln",
+   "13 nach 7",
+   "Bar nach 22",
+   "6 raus",
+   "wie viele Augen",
+   "zurück",
+   "spiele Backgammon mit echten Würfeln",
+   "zeig die Regeln"
+  ]
+ },
+ "cp": {
+  "title": "Backgammon",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "pips": "Augen übrig (du – Emkay)",
+  "dice_kind": "Würfel"
+ },
+ "cp_dice": {
+  "label": "Deine Würfel",
+  "screen": "Auf dem Bildschirm",
+  "real": "Echte Würfel - du sagst es Emkay"
+ }
+}

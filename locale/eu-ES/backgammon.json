@@ -1,0 +1,198 @@
+{
+ "lang": "eu",
+ "title": "Backgammon",
+ "names": [
+  "backgammon",
+  "backgammon partida bat"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "emkay_first": [
+  "zu hasi",
+  "hasi zu",
+  "emkay hasten da"
+ ],
+ "real_dice": [
+  "benetako dadoekin",
+  "benetako dadoak",
+  "nire dadoak"
+ ],
+ "screen_dice": [
+  "pantailako dadoekin",
+  "pantailan",
+  "bota zuk niregatik"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer esan behar dut"
+ ],
+ "status_q": [
+  "markagailua",
+  "zenbat puntu",
+  "egoera",
+  "nola noa",
+  "puntu kontua"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "zer egin duzu",
+  "zein izan da zure mugimendua",
+  "zure mugimendua"
+ ],
+ "hint": [
+  "aholku bat",
+  "eman aholku bat",
+  "lagundu",
+  "zer mugitu",
+  "proposatu mugimendu bat"
+ ],
+ "undo": [
+  "desegin",
+  "atzera"
+ ],
+ "roll": [
+  "bota",
+  "bota dadoak",
+  "bota niregatik",
+  "jaurti",
+  "nire txanda"
+ ],
+ "bar": [
+  "barra",
+  "barratik"
+ ],
+ "off": [
+  "kanpora",
+  "atera"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Puntuak 1etik 24ra zenbakituta daude zure aldetik. Zure fitxa zuriak 24tik 1era doaz eta ateratzen dira; Emkayren gorriak alderantziz. Esan mugimendu bat nondik eta nora: 13tik 7ra.",
+  "Bota bi dado eta mugitu fitxa bat dado bakoitzak adierazten duena - edo fitxa bakar bat biak. Bikoitz bat lau aldiz jokatzen da. Erabili bi dadoak ahal baduzu.",
+  "Emkayren bi fitxa edo gehiago dituen puntua itxita dago. Fitxa bakar bat jan daiteke: barrara doa eta berriro sartu behar da - barratik 22ra - beste ezer mugitu aurretik.",
+  "Zure fitxa guztiak zure etxean daudenean, 1etik 6ra, atera itzazu: 6 kanpora. Hamabostak lehenik ateratzen dituenak irabazten du - gammon bat bestea batere atera gabe badago.",
+  "Esan bota, edo benetako dadoen bi zenbakiak. Benetako taula batean: mugitu Emkayren fitxak berak esan bezala. Esan desegin txanda honetako mugimenduak atzera egiteko."
+ ],
+ "say": {
+  "intro": "Ongi etorri Backgammonera!",
+  "welcome_back": "Ongi etorri berriro Backgammonera.",
+  "bye": "Jokoa gordeta dago. Esan jokatu backgammon jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "bat ere ez",
+  "intro_rules": "Zuk zuriekin jokatzen duzu, nik gorriekin. Puntuak 1etik 24ra zenbakituta daude zure aldetik: zure fitxak 1erantz jaisten dira eta ateratzen, nireak igotzen. Esan bota, eta mugimendu bat nondik eta nora - 13tik 7ra. Benetako taula batean ari zara? Orduan mugitu nire fitxak nik esan bezala.",
+  "intro_real": "Zuk zuriekin eta zure dadoekin jokatzen duzu, nik gorriekin eta nireak pantailan botatzen ditut. Puntuak 1etik 24ra zenbakituta daude zure aldetik. Bota, esan bi zenbakiak, eta esan mugimendu bat nondik eta nora - 13tik 7ra. Mugitu nire fitxak nik esan bezala.",
+  "i_start": "Ni hasten naiz.",
+  "your_roll": "Zure txanda botatzeko - esan bota.",
+  "your_roll_real": "Zure txanda botatzeko - bota zure dadoak eta esan zenbakiak.",
+  "your_move": "Zure txanda mugitzeko - geratzen dira: {dice}.",
+  "you_rolled": "Hau atera duzu: {dice}.",
+  "i_roll": "Botatzen dut: {dice}:",
+  "i_rolled": "Hau atera dut: {dice}:",
+  "dice_pair": "{a} eta {b}",
+  "doubles": "bikoitza {a}",
+  "move": "{frm}tik {to}ra",
+  "the_bar": "barra",
+  "off": "kanpora",
+  "you_hit": "{point}ean jaten nauzu - nire fitxa barrara doa.",
+  "i_hit": "{point}ean jaten zaitut - jarri zure fitxa barran.",
+  "you_cannot": "Ezin duzu mugitu.",
+  "i_cannot": "Ezin dut mugitu.",
+  "status": "Zuri {you} puntu geratzen zaizkizu, niri {me}.",
+  "borne_off": "Kanpoan: zu {you}, ni {me}.",
+  "say_roll": "Esan bota.",
+  "say_roll_real": "Bota zure dadoak eta esan bi zenbakiak, adibidez 6 eta 4.",
+  "two_dice": "Bi dadoak behar ditut - esan bi zenbakiak.",
+  "say_move": "Esan mugimendu bat nondik eta nora, adibidez 13tik 7ra - edo barratik 22ra, edo 6 kanpora.",
+  "cannot_from": "{frm}ean ez dago mugi daitekeen zure fitxarik.",
+  "can_go": "{frm}etik hona joan zaitezke: {to}.",
+  "bar_first": "Barran fitxa bat duzu - sartu lehenik: barratik puntu batera.",
+  "no_checker": "Ez duzu fitxarik {frm}ean.",
+  "illegal": "{frm}tik {to}ra ez dator bat jokatzeko geratzen denarekin: {dice}.",
+  "hint": "Saiatu: {moves}.",
+  "undone": "Txanda honetako zure mugimenduak desegin dira.",
+  "nothing_to_undo": "Ez dago ezer desegiteko.",
+  "you_win": "Hamabostak kanpoan - zuk irabazten duzu! Ondo jokatua! Esan joko berria beste baterako.",
+  "you_win_gammon": "Hamabostak kanpoan nik bat atera aurretik - gammon bat! Zuk irabazten duzu! Esan joko berria beste baterako.",
+  "i_win": "Hamabostak kanpoan - nik irabazten dut. Joko ona! Esan joko berria beste baterako.",
+  "i_win_gammon": "Hamabostak kanpoan zuk bat atera aurretik - gammon bat niretzat. Esan joko berria beste baterako.",
+  "help": "Esan bota, eta gero mugimendu bakoitza nondik eta nora - 13tik 7ra, barratik 22ra, 6 kanpora. Esan puntu bat bakarrik nora joan daitekeen entzuteko. Galdetu puntu kontua, aholku bat edo nire mugimendua; esan desegin txanda hau atzera egiteko.",
+  "help_real": "Bota zure dadoak eta esan bi zenbakiak - 6 eta 4 - eta gero mugimendu bakoitza nondik eta nora - 13tik 7ra, barratik 22ra, 6 kanpora. Galdetu puntu kontua, aholku bat edo nire mugimendua; esan desegin txanda hau atzera egiteko."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "your_roll": "Zure txanda botatzeko",
+  "your_move": "Zure txanda mugitzeko",
+  "off_n": "kanpoan: {n}",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du"
+ },
+ "store": {
+  "name": "Backgammon",
+  "description": "Backgammon Emkayren aurka ahotsez. Puntuak 1etik 24ra zenbakituta daude zure aldetik, beraz mugimendu bat \"13tik 7ra\" besterik ez da - \"barratik 22ra\", \"6 kanpora\". Esan bota, edo zure dadoen zenbakiak. Emkayk bere dadoak botatzen ditu eta bere mugimenduak zenbaki berberekin esaten ditu - jokatu pantailan edo zure taulan. Esan \"jokatu backgammon\".",
+  "examples": [
+   "jokatu backgammon",
+   "bota",
+   "13tik 7ra",
+   "barratik 22ra",
+   "6 kanpora",
+   "zenbat puntu",
+   "desegin",
+   "jokatu backgammon benetako dadoekin",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Backgammon",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "pips": "Geratzen diren puntuak (zu – Emkay)",
+  "dice_kind": "Dadoak"
+ },
+ "cp_dice": {
+  "label": "Zure dadoak",
+  "screen": "Pantailan",
+  "real": "Benetako dadoak - Emkayri esaten diozu"
+ }
+}

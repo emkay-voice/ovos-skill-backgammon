@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-backgammon.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-backgammon",
+  "package_name": "ovos-skill-backgammon",
+  "pip_spec": "ovos-skill-backgammon",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Gamão",
+  "description": "Gamão contra a Emkay pela voz. As casas são numeradas de 1 a 24 do seu lado, então uma jogada é só \"13 para 7\" - \"barra para 22\", \"6 fora\". Diga jogue, ou os números dos seus próprios dados. A Emkay joga os dados dela e diz as jogadas com os mesmos números - jogue na tela ou no seu próprio tabuleiro. Diga \"jogar gamão\".",
+  "examples": [
+    "jogar gamão",
+    "jogue",
+    "13 para 7",
+    "barra para 22",
+    "6 fora",
+    "quantos pontos",
+    "desfazer",
+    "jogar gamão com dados de verdade",
+    "mostre as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png"
+}

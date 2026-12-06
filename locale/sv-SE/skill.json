@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-backgammon.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-backgammon",
+  "package_name": "ovos-skill-backgammon",
+  "pip_spec": "ovos-skill-backgammon",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Backgammon",
+  "description": "Backgammon mot Emkay med rösten. Spetsarna är numrerade 1 till 24 från din sida, så ett drag är bara \"13 till 7\" - \"baren till 22\", \"6 ut\". Säg slå, eller siffrorna på dina egna tärningar. Emkay slår sina egna tärningar och säger sina drag med samma siffror - spela på skärmen eller på ditt eget bräde. Säg \"spela backgammon\".",
+  "examples": [
+    "spela backgammon",
+    "slå",
+    "13 till 7",
+    "baren till 22",
+    "6 ut",
+    "hur många ögon",
+    "ångra",
+    "spela backgammon med riktiga tärningar",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png"
+}

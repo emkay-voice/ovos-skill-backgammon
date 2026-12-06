@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-backgammon.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-backgammon",
+  "package_name": "ovos-skill-backgammon",
+  "pip_spec": "ovos-skill-backgammon",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Backgammon",
+  "description": "Backgammon contra Emkay coa voz. Os puntos están numerados do 1 ao 24 desde o teu lado, así que unha xogada é só \"13 a 7\" - \"barra a 22\", \"6 fóra\". Di tira, ou os números dos teus propios dados. Emkay tira os seus dados e di as súas xogadas cos mesmos números - xoga na pantalla ou no teu taboleiro. Di \"xoga ao backgammon\".",
+  "examples": [
+    "xoga ao backgammon",
+    "tira",
+    "13 a 7",
+    "barra a 22",
+    "6 fóra",
+    "cantos puntos",
+    "desfacer",
+    "xoga ao backgammon con dados de verdade",
+    "amosa as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png"
+}

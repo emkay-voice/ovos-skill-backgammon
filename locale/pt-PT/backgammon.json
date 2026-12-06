@@ -1,0 +1,202 @@
+{
+ "lang": "pt",
+ "title": "Gamão",
+ "names": [
+  "gamão",
+  "backgammon",
+  "uma partida de gamão"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "começas tu",
+  "começa tu",
+  "emkay começa"
+ ],
+ "real_dice": [
+  "com dados a sério",
+  "dados a sério",
+  "os meus dados"
+ ],
+ "screen_dice": [
+  "com os dados no ecrã",
+  "no ecrã",
+  "lança por mim"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu digo"
+ ],
+ "status_q": [
+  "resultado",
+  "quantos pontos",
+  "situação",
+  "como estou",
+  "contagem de pontos"
+ ],
+ "repeat": [
+  "repete",
+  "diz outra vez",
+  "o que fizeste",
+  "qual foi a tua jogada",
+  "a tua jogada"
+ ],
+ "hint": [
+  "uma dica",
+  "dá-me uma dica",
+  "ajuda-me",
+  "o que eu movo",
+  "sugere uma jogada"
+ ],
+ "undo": [
+  "desfazer",
+  "volta atrás"
+ ],
+ "roll": [
+  "lança",
+  "lança os dados",
+  "lança por mim",
+  "rola",
+  "a minha vez"
+ ],
+ "bar": [
+  "barra",
+  "a barra",
+  "da barra"
+ ],
+ "off": [
+  "fora",
+  "tirar",
+  "tira"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "para o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do início",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "As casas estão numeradas de 1 a 24 do teu lado. As tuas peças brancas vão do 24 até ao 1 e saem; as vermelhas da Emkay vão ao contrário. Diz uma jogada como de e para: 13 para 7.",
+  "Lança dois dados e anda uma peça o número de cada dado - ou uma só peça os dois. Um duplo joga-se quatro vezes. Usa os dois dados se puderes.",
+  "Uma casa com duas ou mais peças da Emkay está fechada. Uma peça sozinha pode ser batida: vai para a barra e tem de entrar outra vez - barra para 22 - antes de qualquer outra jogada.",
+  "Quando todas as tuas peças estiverem em casa, casas 1 a 6, tira-as: 6 fora. O primeiro a tirar as quinze ganha - um gammon se o outro não tirou nenhuma.",
+  "Diz lança, ou os dois números de dados a sério. Num tabuleiro a sério: mexe as peças da Emkay como ela disser. Diz desfazer para voltar atrás as jogadas desta vez."
+ ],
+ "say": {
+  "intro": "Bem-vindo ao Gamão!",
+  "welcome_back": "Bem-vindo de volta ao Gamão.",
+  "bye": "O jogo está guardado. Diz jogar gamão para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhum",
+  "intro_rules": "Tu jogas com as brancas, eu com as vermelhas. As casas estão numeradas de 1 a 24 do teu lado: as tuas peças descem até ao 1 e saem, as minhas sobem. Diz lança, e uma jogada como de e para - 13 para 7. Estás a jogar num tabuleiro a sério? Então mexe as minhas peças como eu disser.",
+  "intro_real": "Tu jogas com as brancas e os teus próprios dados, eu com as vermelhas e lanço os meus no ecrã. As casas estão numeradas de 1 a 24 do teu lado. Lança, diz-me os dois números, e diz uma jogada como de e para - 13 para 7. Mexe as minhas peças como eu disser.",
+  "i_start": "Começo eu.",
+  "your_roll": "A tua vez de lançar - diz lança.",
+  "your_roll_real": "A tua vez de lançar - lança os teus dados e diz-me os números.",
+  "your_move": "A tua vez de mexer - faltam {dice}.",
+  "you_rolled": "Tiraste {dice}.",
+  "i_roll": "Tiro {dice}:",
+  "i_rolled": "Tirei {dice}:",
+  "dice_pair": "{a} e {b}",
+  "doubles": "duplo {a}",
+  "move": "{frm} para {to}",
+  "the_bar": "a barra",
+  "off": "fora",
+  "you_hit": "Bates-me no {point} - a minha peça vai para a barra.",
+  "i_hit": "Bato-te no {point} - põe a tua peça na barra.",
+  "you_cannot": "Não podes mexer.",
+  "i_cannot": "Não posso mexer.",
+  "status": "Faltam-te {you} pontos, a mim {me}.",
+  "borne_off": "Fora: tu {you}, eu {me}.",
+  "say_roll": "Diz lança.",
+  "say_roll_real": "Lança os teus dados e diz-me os dois números, por exemplo 6 e 4.",
+  "two_dice": "Preciso dos dois dados - diz-me os dois números.",
+  "say_move": "Diz uma jogada como de e para, por exemplo 13 para 7 - ou barra para 22, ou 6 fora.",
+  "cannot_from": "Nenhuma peça tua no {frm} se pode mexer.",
+  "can_go": "Do {frm} podes ir para {to}.",
+  "bar_first": "Tens uma peça na barra - põe-na para dentro primeiro: barra para uma casa.",
+  "no_checker": "Não tens nenhuma peça no {frm}.",
+  "illegal": "{frm} para {to} não serve com o que falta jogar: {dice}.",
+  "hint": "Experimenta {moves}.",
+  "undone": "As tuas jogadas desta vez foram desfeitas.",
+  "nothing_to_undo": "Não há nada para desfazer.",
+  "you_win": "As quinze fora - ganhas tu! Muito bem jogado! Diz novo jogo para outro.",
+  "you_win_gammon": "As quinze fora antes de eu tirar alguma - um gammon! Ganhas tu! Diz novo jogo para outro.",
+  "i_win": "As quinze fora - ganho eu. Bom jogo! Diz novo jogo para outro.",
+  "i_win_gammon": "As quinze fora antes de tirares alguma - um gammon para mim. Diz novo jogo para outro.",
+  "help": "Diz lança, e depois cada jogada como de e para - 13 para 7, barra para 22, 6 fora. Diz uma casa sozinha para ouvir para onde pode ir. Pergunta a contagem de pontos, uma dica ou a minha jogada; diz desfazer para voltar atrás esta vez.",
+  "help_real": "Lança os teus dados e diz-me os dois números - 6 e 4 - e depois cada jogada como de e para - 13 para 7, barra para 22, 6 fora. Pergunta a contagem de pontos, uma dica ou a minha jogada; diz desfazer para voltar atrás esta vez."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_roll": "A tua vez de lançar",
+  "your_move": "A tua vez de mexer",
+  "off_n": "fora: {n}",
+  "won": "Ganhaste!",
+  "lost": "A Emkay ganhou"
+ },
+ "store": {
+  "name": "Gamão",
+  "description": "Gamão contra a Emkay pela voz. As casas estão numeradas de 1 a 24 do teu lado, por isso uma jogada é só \"13 para 7\" - \"barra para 22\", \"6 fora\". Diz lança, ou os números dos teus próprios dados. A Emkay lança os dados dela e diz as jogadas com os mesmos números - joga no ecrã ou no teu próprio tabuleiro. Diz \"jogar gamão\".",
+  "examples": [
+   "jogar gamão",
+   "lança",
+   "13 para 7",
+   "barra para 22",
+   "6 fora",
+   "quantos pontos",
+   "desfazer",
+   "jogar gamão com dados a sério",
+   "mostra as regras"
+  ]
+ },
+ "cp": {
+  "title": "Gamão",
+  "game": "O jogo",
+  "none": "Nenhum jogo guardado – diz jogar para começar um.",
+  "playing": "O jogo está a decorrer.",
+  "play": "Jogar no dispositivo",
+  "started": "Começa no dispositivo.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo guardado foi apagado.",
+  "confirm_reset": "Apagar o jogo guardado?",
+  "stop": "Parar o jogo",
+  "settings": "Definições",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação do ecrã",
+  "layout_auto": "Como o ecrã está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "pips": "Pontos que faltam (tu – Emkay)",
+  "dice_kind": "Dados"
+ },
+ "cp_dice": {
+  "label": "Os teus dados",
+  "screen": "No ecrã",
+  "real": "Dados a sério - dizes à Emkay"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "lang": "sv",
+ "title": "Backgammon",
+ "names": [
+  "backgammon",
+  "ett parti backgammon",
+  "brädspel backgammon"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "emkay_first": [
+  "du börjar",
+  "börja du",
+  "emkay börjar"
+ ],
+ "real_dice": [
+  "med riktiga tärningar",
+  "riktiga tärningar",
+  "mina egna tärningar"
+ ],
+ "screen_dice": [
+  "med tärningar på skärmen",
+  "på skärmen",
+  "du slår för mig"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag säga"
+ ],
+ "status_q": [
+  "ställningen",
+  "hur många ögon",
+  "status",
+  "hur går det",
+  "ögonräkning"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vad gjorde du",
+  "vad var ditt drag",
+  "ditt drag"
+ ],
+ "hint": [
+  "ett tips",
+  "ge mig ett tips",
+  "hjälp mig",
+  "vad ska jag flytta",
+  "föreslå ett drag"
+ ],
+ "undo": [
+  "ångra",
+  "ta tillbaka",
+  "backa"
+ ],
+ "roll": [
+  "slå",
+  "slå tärningarna",
+  "slå för mig",
+  "kasta",
+  "min tur"
+ ],
+ "bar": [
+  "baren",
+  "bar",
+  "från baren"
+ ],
+ "off": [
+  "ut",
+  "av brädet",
+  "spela ut"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Spetsarna är numrerade 1 till 24 från din sida. Dina vita pjäser går från 24 ner till 1 och ut; Emkays röda åt andra hållet. Säg ett drag som från och till: 13 till 7.",
+  "Slå två tärningar och flytta en pjäs så många steg som varje tärning visar - eller en pjäs båda. En dubbel spelas fyra gånger. Använd båda tärningarna om du kan.",
+  "En spets med två eller fler av Emkays pjäser är stängd. En ensam pjäs kan slås: den hamnar på baren och måste in igen - baren till 22 - innan något annat flyttas.",
+  "När alla dina pjäser är i ditt hemfält, spets 1 till 6, spelar du ut dem: 6 ut. Den som först har alla femton ute vinner - en gammon om den andra inte har någon ute.",
+  "Säg slå, eller de två siffrorna på riktiga tärningar. På ett riktigt bräde: flytta Emkays pjäser som den säger. Säg ångra för att ta tillbaka turens drag."
+ ],
+ "say": {
+  "intro": "Välkommen till Backgammon!",
+  "welcome_back": "Välkommen tillbaka till Backgammon.",
+  "bye": "Spelet är sparat. Säg spela backgammon för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "inga",
+  "intro_rules": "Du spelar vit, jag spelar röd. Spetsarna är numrerade 1 till 24 från din sida: dina pjäser går ner mot 1 och ut, mina går upp. Säg slå, och ett drag som från och till - 13 till 7. Spelar du på ett riktigt bräde? Flytta då mina pjäser som jag säger.",
+  "intro_real": "Du spelar vit med dina egna tärningar, jag spelar röd och slår mina på skärmen. Spetsarna är numrerade 1 till 24 från din sida. Slå, säg de två siffrorna, och säg ett drag som från och till - 13 till 7. Flytta mina pjäser som jag säger.",
+  "i_start": "Jag börjar.",
+  "your_roll": "Din tur att slå - säg slå.",
+  "your_roll_real": "Din tur att slå - slå dina tärningar och säg siffrorna.",
+  "your_move": "Ditt drag - {dice} kvar.",
+  "you_rolled": "Du slog {dice}.",
+  "i_roll": "Jag slår {dice}:",
+  "i_rolled": "Jag slog {dice}:",
+  "dice_pair": "{a} och {b}",
+  "doubles": "dubbel {a}",
+  "move": "{frm} till {to}",
+  "the_bar": "baren",
+  "off": "ut",
+  "you_hit": "Du slår mig på {point} - min pjäs hamnar på baren.",
+  "i_hit": "Jag slår dig på {point} - sätt din pjäs på baren.",
+  "you_cannot": "Du kan inte flytta.",
+  "i_cannot": "Jag kan inte flytta.",
+  "status": "Du har {you} ögon kvar, jag har {me}.",
+  "borne_off": "Utspelade: du {you}, jag {me}.",
+  "say_roll": "Säg slå.",
+  "say_roll_real": "Slå dina tärningar och säg de två siffrorna, till exempel 6 och 4.",
+  "two_dice": "Jag behöver båda tärningarna - säg de två siffrorna.",
+  "say_move": "Säg ett drag som från och till, till exempel 13 till 7 - eller baren till 22, eller 6 ut.",
+  "cannot_from": "Ingen av dina pjäser på {frm} kan flytta.",
+  "can_go": "Från {frm} kan du gå till {to}.",
+  "bar_first": "Du har en pjäs på baren - få in den först: baren till en spets.",
+  "no_checker": "Du har ingen pjäs på {frm}.",
+  "illegal": "{frm} till {to} passar inte med det som är kvar att spela: {dice}.",
+  "hint": "Prova {moves}.",
+  "undone": "Dina drag den här turen är tillbakatagna.",
+  "nothing_to_undo": "Det finns inget att ta tillbaka.",
+  "you_win": "Alla femton ute - du vinner! Bra spelat! Säg nytt spel för ett till.",
+  "you_win_gammon": "Alla femton ute innan jag fick ut någon - en gammon! Du vinner! Säg nytt spel för ett till.",
+  "i_win": "Alla femton ute - jag vinner. Bra spel! Säg nytt spel för ett till.",
+  "i_win_gammon": "Alla femton ute innan du fick ut någon - en gammon till mig. Säg nytt spel för ett till.",
+  "help": "Säg slå, och sedan varje drag som från och till - 13 till 7, baren till 22, 6 ut. Säg en spets ensam för att höra vart den kan gå. Fråga om ögonräkningen, ett tips eller mitt drag; säg ångra för att ta tillbaka turen.",
+  "help_real": "Slå dina tärningar och säg de två siffrorna - 6 och 4 - och sedan varje drag som från och till - 13 till 7, baren till 22, 6 ut. Fråga om ögonräkningen, ett tips eller mitt drag; säg ångra för att ta tillbaka turen."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_roll": "Din tur att slå",
+  "your_move": "Ditt drag",
+  "off_n": "ute: {n}",
+  "won": "Du vann!",
+  "lost": "Emkay vann"
+ },
+ "store": {
+  "name": "Backgammon",
+  "description": "Backgammon mot Emkay med rösten. Spetsarna är numrerade 1 till 24 från din sida, så ett drag är bara \"13 till 7\" - \"baren till 22\", \"6 ut\". Säg slå, eller siffrorna på dina egna tärningar. Emkay slår sina egna tärningar och säger sina drag med samma siffror - spela på skärmen eller på ditt eget bräde. Säg \"spela backgammon\".",
+  "examples": [
+   "spela backgammon",
+   "slå",
+   "13 till 7",
+   "baren till 22",
+   "6 ut",
+   "hur många ögon",
+   "ångra",
+   "spela backgammon med riktiga tärningar",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Backgammon",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "pips": "Ögon kvar (du – Emkay)",
+  "dice_kind": "Tärningar"
+ },
+ "cp_dice": {
+  "label": "Dina tärningar",
+  "screen": "På skärmen",
+  "real": "Riktiga tärningar - du säger till Emkay"
+ }
+}

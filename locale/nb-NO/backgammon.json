@@ -1,0 +1,202 @@
+{
+ "lang": "nb",
+ "title": "Backgammon",
+ "names": [
+  "backgammon",
+  "et parti backgammon"
+ ],
+ "levels": {
+  "easy": [
+   "lett",
+   "enkel",
+   "for barn"
+  ],
+  "hard": [
+   "vanskelig",
+   "vrien"
+  ]
+ },
+ "emkay_first": [
+  "du begynner",
+  "begynn du",
+  "emkay begynner"
+ ],
+ "real_dice": [
+  "med ekte terninger",
+  "ekte terninger",
+  "mine egne terninger"
+ ],
+ "screen_dice": [
+  "med terninger på skjermen",
+  "på skjermen",
+  "du kaster for meg"
+ ],
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg si"
+ ],
+ "status_q": [
+  "stillingen",
+  "hvor mange øyne",
+  "status",
+  "hvordan går det",
+  "øyetall"
+ ],
+ "repeat": [
+  "gjenta",
+  "si det igjen",
+  "hva gjorde du",
+  "hva var trekket ditt",
+  "trekket ditt"
+ ],
+ "hint": [
+  "et tips",
+  "gi meg et tips",
+  "hjelp meg",
+  "hva skal jeg flytte",
+  "foreslå et trekk"
+ ],
+ "undo": [
+  "angre",
+  "ta tilbake",
+  "gå tilbake"
+ ],
+ "roll": [
+  "kast",
+  "kast terningene",
+  "kast for meg",
+  "trill",
+  "min tur"
+ ],
+ "bar": [
+  "baren",
+  "bar",
+  "fra baren"
+ ],
+ "off": [
+  "ut",
+  "av brettet",
+  "spill ut"
+ ],
+ "quit": [
+  "slutt å spille",
+  "avslutt spillet",
+  "jeg vil slutte",
+  "pause spillet",
+  "stopp spillet"
+ ],
+ "restart": [
+  "begynn på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Feltene har numrene 1 til 24 fra din side. Dine hvite brikker går fra 24 ned til 1 og ut; Emkays røde går den andre veien. Si et trekk som fra og til: 13 til 7.",
+  "Kast to terninger og flytt en brikke så mange øyne som hver terning viser - eller én brikke begge. En dobbel spilles fire ganger. Bruk begge terningene hvis du kan.",
+  "Et felt med to eller flere av Emkays brikker er stengt. En enslig brikke kan slås: den havner på baren og må inn igjen - baren til 22 - før noe annet flyttes.",
+  "Når alle brikkene dine er i hjemmet ditt, felt 1 til 6, spiller du dem ut: 6 ut. Den første med alle femten ute vinner - en gammon hvis den andre ikke har noen ute.",
+  "Si kast, eller de to tallene på ekte terninger. På et ekte brett: flytt Emkays brikker slik den sier. Si angre for å ta tilbake turens trekk."
+ ],
+ "say": {
+  "intro": "Velkommen til Backgammon!",
+  "welcome_back": "Velkommen tilbake til Backgammon.",
+  "bye": "Spillet er lagret. Si spill backgammon for å fortsette.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_rules": "Du spiller hvit, jeg spiller rød. Feltene har numrene 1 til 24 fra din side: brikkene dine går ned mot 1 og ut, mine går opp. Si kast, og et trekk som fra og til - 13 til 7. Spiller du på et ekte brett? Flytt da brikkene mine slik jeg sier.",
+  "intro_real": "Du spiller hvit med dine egne terninger, jeg spiller rød og kaster mine på skjermen. Feltene har numrene 1 til 24 fra din side. Kast, si de to tallene, og si et trekk som fra og til - 13 til 7. Flytt brikkene mine slik jeg sier.",
+  "i_start": "Jeg begynner.",
+  "your_roll": "Din tur til å kaste - si kast.",
+  "your_roll_real": "Din tur til å kaste - kast terningene dine og si tallene.",
+  "your_move": "Ditt trekk - {dice} igjen.",
+  "you_rolled": "Du kastet {dice}.",
+  "i_roll": "Jeg kaster {dice}:",
+  "i_rolled": "Jeg kastet {dice}:",
+  "dice_pair": "{a} og {b}",
+  "doubles": "dobbel {a}",
+  "move": "{frm} til {to}",
+  "the_bar": "baren",
+  "off": "ut",
+  "you_hit": "Du slår meg på {point} - brikken min havner på baren.",
+  "i_hit": "Jeg slår deg på {point} - sett brikken din på baren.",
+  "you_cannot": "Du kan ikke flytte.",
+  "i_cannot": "Jeg kan ikke flytte.",
+  "status": "Du har {you} øyne igjen, jeg har {me}.",
+  "borne_off": "Spilt ut: du {you}, jeg {me}.",
+  "say_roll": "Si kast.",
+  "say_roll_real": "Kast terningene dine og si de to tallene, for eksempel 6 og 4.",
+  "two_dice": "Jeg trenger begge terningene - si de to tallene.",
+  "say_move": "Si et trekk som fra og til, for eksempel 13 til 7 - eller baren til 22, eller 6 ut.",
+  "cannot_from": "Ingen av brikkene dine på {frm} kan flytte.",
+  "can_go": "Fra {frm} kan du gå til {to}.",
+  "bar_first": "Du har en brikke på baren - få den inn først: baren til et felt.",
+  "no_checker": "Du har ingen brikke på {frm}.",
+  "illegal": "{frm} til {to} passer ikke med det som er igjen å spille: {dice}.",
+  "hint": "Prøv {moves}.",
+  "undone": "Trekkene dine denne turen er tatt tilbake.",
+  "nothing_to_undo": "Det er ikke noe å ta tilbake.",
+  "you_win": "Alle femten ute - du vinner! Godt spilt! Si nytt spill for et til.",
+  "you_win_gammon": "Alle femten ute før jeg fikk ut noen - en gammon! Du vinner! Si nytt spill for et til.",
+  "i_win": "Alle femten ute - jeg vinner. Godt spill! Si nytt spill for et til.",
+  "i_win_gammon": "Alle femten ute før du fikk ut noen - en gammon til meg. Si nytt spill for et til.",
+  "help": "Si kast, og så hvert trekk som fra og til - 13 til 7, baren til 22, 6 ut. Si et felt alene for å høre hvor brikken kan gå. Spør om øyetallet, et tips eller trekket mitt; si angre for å ta tilbake turen.",
+  "help_real": "Kast terningene dine og si de to tallene - 6 og 4 - og så hvert trekk som fra og til - 13 til 7, baren til 22, 6 ut. Spør om øyetallet, et tips eller trekket mitt; si angre for å ta tilbake turen."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_roll": "Din tur til å kaste",
+  "your_move": "Ditt trekk",
+  "off_n": "ute: {n}",
+  "won": "Du vant!",
+  "lost": "Emkay vant"
+ },
+ "store": {
+  "name": "Backgammon",
+  "description": "Backgammon mot Emkay med stemmen. Feltene har numrene 1 til 24 fra din side, så et trekk er bare \"13 til 7\" - \"baren til 22\", \"6 ut\". Si kast, eller tallene på dine egne terninger. Emkay kaster sine egne terninger og sier trekkene sine med de samme tallene - spill på skjermen eller på ditt eget brett. Si \"spill backgammon\".",
+  "examples": [
+   "spill backgammon",
+   "kast",
+   "13 til 7",
+   "baren til 22",
+   "6 ut",
+   "hvor mange øyne",
+   "angre",
+   "spill backgammon med ekte terninger",
+   "vis reglene"
+  ]
+ },
+ "cp": {
+  "title": "Backgammon",
+  "game": "Spillet",
+  "none": "Ingen lagret spill – si spill for å starte et.",
+  "playing": "Spillet er i gang nå.",
+  "play": "Spill på enheten",
+  "started": "Det starter på enheten.",
+  "reset": "Begynn på nytt",
+  "was_reset": "Det lagrede spillet er borte.",
+  "confirm_reset": "Kaste det lagrede spillet?",
+  "stop": "Stopp spillet",
+  "settings": "Innstillinger",
+  "pictures": "Vis bilder",
+  "layout": "Skjermretning",
+  "layout_auto": "Slik skjermen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "pips": "Øyne igjen (du – Emkay)",
+  "dice_kind": "Terninger"
+ },
+ "cp_dice": {
+  "label": "Dine terninger",
+  "screen": "På skjermen",
+  "real": "Ekte terninger - du sier det til Emkay"
+ }
+}

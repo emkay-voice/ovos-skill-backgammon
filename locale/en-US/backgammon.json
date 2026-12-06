@@ -1,0 +1,205 @@
+{
+ "lang": "en",
+ "title": "Backgammon",
+ "names": [
+  "backgammon",
+  "a game of backgammon"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "emkay_first": [
+  "you start",
+  "you begin",
+  "emkay starts"
+ ],
+ "real_dice": [
+  "with real dice",
+  "real dice",
+  "my own dice",
+  "with my dice"
+ ],
+ "screen_dice": [
+  "with screen dice",
+  "on the screen",
+  "you roll for me"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i say"
+ ],
+ "status_q": [
+  "score",
+  "how many pips",
+  "status",
+  "how am i doing",
+  "pip count"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "what did you do",
+  "what was your move",
+  "your move"
+ ],
+ "hint": [
+  "hint",
+  "a hint",
+  "help me",
+  "what should i move",
+  "suggest a move"
+ ],
+ "undo": [
+  "undo",
+  "take back",
+  "take that back",
+  "go back"
+ ],
+ "roll": [
+  "roll",
+  "roll the dice",
+  "roll for me",
+  "throw",
+  "my turn"
+ ],
+ "bar": [
+  "bar",
+  "the bar",
+  "from the bar"
+ ],
+ "off": [
+  "off",
+  "bear off",
+  "home"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "The points are numbered 1 to 24 from your side. Your white checkers go from 24 down to 1 and off; Emkay's red go the other way. Say a move as from and to: 13 to 7.",
+  "Roll two dice and move a checker the number on each die - or one checker both. A double plays four times. Use both dice if you can.",
+  "A point with two or more of Emkay's checkers is closed. A lone checker can be hit: it goes on the bar and must come in again - bar to 22 - before anything else moves.",
+  "When all your checkers are in your home, points 1 to 6, bear them off: 6 off. The first with all fifteen off wins - a gammon if the other has none off.",
+  "Say roll, or the two numbers on real dice. On a real board: move Emkay's checkers as it says. Say undo to take back this turn's moves."
+ ],
+ "say": {
+  "intro": "Welcome to Backgammon!",
+  "welcome_back": "Welcome back to Backgammon.",
+  "bye": "The game is saved. Say play backgammon to go on.",
+  "list": "{items} and {last}",
+  "none": "none",
+  "intro_rules": "You play white, I play red. The points are numbered 1 to 24 from your side: your checkers go down to 1 and off, mine go up. Say roll, and a move as from and to - 13 to 7. Playing on a real board? Then move my checkers as I say.",
+  "intro_real": "You play white with your own dice, I play red and roll mine on the screen. The points are numbered 1 to 24 from your side. Roll, tell me the two numbers, and say a move as from and to - 13 to 7. Move my checkers as I say.",
+  "i_start": "I begin.",
+  "your_roll": "Your roll - say roll.",
+  "your_roll_real": "Your roll - roll your dice and tell me the numbers.",
+  "your_move": "Your move - {dice} to play.",
+  "you_rolled": "You rolled {dice}.",
+  "i_roll": "I roll {dice}:",
+  "i_rolled": "I rolled {dice}:",
+  "dice_pair": "{a} and {b}",
+  "doubles": "double {a}",
+  "move": "{frm} to {to}",
+  "the_bar": "the bar",
+  "off": "off",
+  "you_hit": "You hit me on {point} - my checker goes on the bar.",
+  "i_hit": "I hit you on {point} - put your checker on the bar.",
+  "you_cannot": "You cannot move.",
+  "i_cannot": "I cannot move.",
+  "status": "You have {you} pips to go, I have {me}.",
+  "borne_off": "Borne off: you {you}, me {me}.",
+  "say_roll": "Say roll.",
+  "say_roll_real": "Roll your dice and tell me the two numbers, for example 6 and 4.",
+  "two_dice": "I need both dice - tell me the two numbers.",
+  "say_move": "Say a move as from and to, for example 13 to 7 - or bar to 22, or 6 off.",
+  "cannot_from": "No checker of yours on {frm} can move.",
+  "can_go": "From {frm} you can go to {to}.",
+  "bar_first": "You have a checker on the bar - bring it in first: bar to a point.",
+  "no_checker": "You have no checker on {frm}.",
+  "illegal": "{frm} to {to} does not fit what is left to play: {dice}.",
+  "hint": "Try {moves}.",
+  "undone": "Your moves this turn are taken back.",
+  "nothing_to_undo": "There is nothing to take back.",
+  "you_win": "All fifteen off - you win! Well played! Say new game for another.",
+  "you_win_gammon": "All fifteen off before I bore off any - a gammon! You win! Say new game for another.",
+  "i_win": "All fifteen off - I win. Good game! Say new game for another.",
+  "i_win_gammon": "All fifteen off before you bore off any - a gammon for me. Say new game for another.",
+  "help": "Say roll, then each move as from and to - 13 to 7, bar to 22, 6 off. Say a point alone to hear where it can go. Ask for the pip count, a hint, or what my move was; say undo to take back this turn.",
+  "help_real": "Roll your dice and tell me the two numbers - 6 and 4 - then each move as from and to - 13 to 7, bar to 22, 6 off. Ask for the pip count, a hint, or what my move was; say undo to take back this turn."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "your_roll": "Your roll",
+  "your_move": "Your move",
+  "off_n": "off: {n}",
+  "won": "You won!",
+  "lost": "Emkay won"
+ },
+ "store": {
+  "name": "Backgammon",
+  "description": "Backgammon against Emkay, by voice. The points are numbered 1 to 24 from your side, so a move is just \"13 to 7\" - \"bar to 22\", \"6 off\". Say roll, or the numbers on your own dice. Emkay rolls its own dice and says its moves in the same numbers - play on the screen or on your own board. Say \"play backgammon\".",
+  "examples": [
+   "play backgammon",
+   "roll",
+   "13 to 7",
+   "bar to 22",
+   "6 off",
+   "how many pips",
+   "undo",
+   "play backgammon with real dice",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Backgammon",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw away the saved game?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Landscape",
+  "pips": "Pips to go (you – Emkay)",
+  "dice_kind": "Dice"
+ },
+ "cp_dice": {
+  "label": "Your dice",
+  "screen": "On the screen",
+  "real": "Real dice - you tell Emkay"
+ }
+}

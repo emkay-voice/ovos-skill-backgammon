@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-backgammon.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-backgammon",
+  "package_name": "ovos-skill-backgammon",
+  "pip_spec": "ovos-skill-backgammon",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Backgammon",
+  "description": "Backgammon Emkayren aurka ahotsez. Puntuak 1etik 24ra zenbakituta daude zure aldetik, beraz mugimendu bat \"13tik 7ra\" besterik ez da - \"barratik 22ra\", \"6 kanpora\". Esan bota, edo zure dadoen zenbakiak. Emkayk bere dadoak botatzen ditu eta bere mugimenduak zenbaki berberekin esaten ditu - jokatu pantailan edo zure taulan. Esan \"jokatu backgammon\".",
+  "examples": [
+    "jokatu backgammon",
+    "bota",
+    "13tik 7ra",
+    "barratik 22ra",
+    "6 kanpora",
+    "zenbat puntu",
+    "desegin",
+    "jokatu backgammon benetako dadoekin",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png"
+}
