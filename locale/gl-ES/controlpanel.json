@@ -21,5 +21,7 @@
  "backgammon.rules": "Regras • Os puntos están numerados do 1 ao 24 desde o teu lado. As túas fichas brancas van do 24 ao 1 e saen; as vermellas de Emkay van ao revés. Di unha xogada como de e a: 13 a 7. • Tira dous dados e move unha ficha o que marca cada dado - ou unha soa ficha os dous. Un dobre xógase catro veces. Usa os dous dados se podes. • Un punto con dúas ou máis fichas de Emkay está pechado. Unha ficha soa pode ser comida: vai á barra e ten que volver entrar - barra a 22 - antes de mover outra cousa. • Cando todas as túas fichas estean na túa casa, puntos 1 a 6, sácaas: 6 fóra. O primeiro en sacar as quince gaña - un gammon se o outro non sacou ningunha. • Di tira, ou os dous números de dados de verdade. Nun taboleiro de verdade: move as fichas de Emkay como diga. Di desfacer para retirar as xogadas desta quenda.",
  "backgammon.dice_label": "Os teus dados",
  "backgammon.dice_screen": "Na pantalla",
- "backgammon.dice_real": "Dados de verdade - dislle a Emkay"
+ "backgammon.dice_real": "Dados de verdade - dislle a Emkay",
+ "backgammon.answer_seconds": "Tempo para pensar (segundos)",
+ "backgammon.answer_seconds.hint": "Canto tempo agarda en silencio unha resposta – escoitando sen palabra de activación – antes dun recordatorio amable."
 }

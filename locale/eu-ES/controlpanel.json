@@ -21,5 +21,7 @@
  "backgammon.rules": "Arauak • Puntuak 1etik 24ra zenbakituta daude zure aldetik. Zure fitxa zuriak 24tik 1era doaz eta ateratzen dira; Emkayren gorriak alderantziz. Esan mugimendu bat nondik eta nora: 13tik 7ra. • Bota bi dado eta mugitu fitxa bat dado bakoitzak adierazten duena - edo fitxa bakar bat biak. Bikoitz bat lau aldiz jokatzen da. Erabili bi dadoak ahal baduzu. • Emkayren bi fitxa edo gehiago dituen puntua itxita dago. Fitxa bakar bat jan daiteke: barrara doa eta berriro sartu behar da - barratik 22ra - beste ezer mugitu aurretik. • Zure fitxa guztiak zure etxean daudenean, 1etik 6ra, atera itzazu: 6 kanpora. Hamabostak lehenik ateratzen dituenak irabazten du - gammon bat bestea batere atera gabe badago. • Esan bota, edo benetako dadoen bi zenbakiak. Benetako taula batean: mugitu Emkayren fitxak berak esan bezala. Esan desegin txanda honetako mugimenduak atzera egiteko.",
  "backgammon.dice_label": "Zure dadoak",
  "backgammon.dice_screen": "Pantailan",
- "backgammon.dice_real": "Benetako dadoak - Emkayri esaten diozu"
+ "backgammon.dice_real": "Benetako dadoak - Emkayri esaten diozu",
+ "backgammon.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "backgammon.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik."
 }

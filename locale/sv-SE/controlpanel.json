@@ -21,5 +21,7 @@
  "backgammon.rules": "Regler • Spetsarna är numrerade 1 till 24 från din sida. Dina vita pjäser går från 24 ner till 1 och ut; Emkays röda åt andra hållet. Säg ett drag som från och till: 13 till 7. • Slå två tärningar och flytta en pjäs så många steg som varje tärning visar - eller en pjäs båda. En dubbel spelas fyra gånger. Använd båda tärningarna om du kan. • En spets med två eller fler av Emkays pjäser är stängd. En ensam pjäs kan slås: den hamnar på baren och måste in igen - baren till 22 - innan något annat flyttas. • När alla dina pjäser är i ditt hemfält, spets 1 till 6, spelar du ut dem: 6 ut. Den som först har alla femton ute vinner - en gammon om den andra inte har någon ute. • Säg slå, eller de två siffrorna på riktiga tärningar. På ett riktigt bräde: flytta Emkays pjäser som den säger. Säg ångra för att ta tillbaka turens drag.",
  "backgammon.dice_label": "Dina tärningar",
  "backgammon.dice_screen": "På skärmen",
- "backgammon.dice_real": "Riktiga tärningar - du säger till Emkay"
+ "backgammon.dice_real": "Riktiga tärningar - du säger till Emkay",
+ "backgammon.answer_seconds": "Betänketid (sekunder)",
+ "backgammon.answer_seconds.hint": "Hur länge den väntar tyst på ett svar – och lyssnar utan väckningsord – innan en vänlig påminnelse."
 }

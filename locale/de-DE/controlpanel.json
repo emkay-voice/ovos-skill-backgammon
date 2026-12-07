@@ -21,5 +21,7 @@
  "backgammon.rules": "Regeln • Die Zungen sind von deiner Seite aus von 1 bis 24 nummeriert. Deine weißen Steine ziehen von 24 hinunter bis 1 und hinaus; Emkays rote in die andere Richtung. Sag einen Zug als von und nach: 13 nach 7. • Wirf zwei Würfel und zieh einen Stein so weit, wie jeder Würfel zeigt - oder einen Stein beide. Ein Pasch wird viermal gespielt. Benutze beide Würfel, wenn du kannst. • Eine Zunge mit zwei oder mehr von Emkays Steinen ist gesperrt. Ein einzelner Stein kann geschlagen werden: er kommt auf die Bar und muss wieder herein - Bar nach 22 - bevor etwas anderes zieht. • Sind alle deine Steine in deinem Heimfeld, Zungen 1 bis 6, würfelst du sie hinaus: 6 raus. Wer zuerst alle fünfzehn draußen hat, gewinnt - ein Gammon, wenn der andere keinen draußen hat. • Sag würfeln, oder die zwei Zahlen echter Würfel. Auf einem echten Brett: zieh Emkays Steine, wie es sagt. Sag zurück, um die Züge dieser Runde zurückzunehmen.",
  "backgammon.dice_label": "Deine Würfel",
  "backgammon.dice_screen": "Auf dem Bildschirm",
- "backgammon.dice_real": "Echte Würfel - du sagst es Emkay"
+ "backgammon.dice_real": "Echte Würfel - du sagst es Emkay",
+ "backgammon.answer_seconds": "Bedenkzeit (Sekunden)",
+ "backgammon.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung."
 }

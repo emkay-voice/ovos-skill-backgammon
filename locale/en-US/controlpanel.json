@@ -21,5 +21,7 @@
  "backgammon.rules": "Rules • The points are numbered 1 to 24 from your side. Your white checkers go from 24 down to 1 and off; Emkay's red go the other way. Say a move as from and to: 13 to 7. • Roll two dice and move a checker the number on each die - or one checker both. A double plays four times. Use both dice if you can. • A point with two or more of Emkay's checkers is closed. A lone checker can be hit: it goes on the bar and must come in again - bar to 22 - before anything else moves. • When all your checkers are in your home, points 1 to 6, bear them off: 6 off. The first with all fifteen off wins - a gammon if the other has none off. • Say roll, or the two numbers on real dice. On a real board: move Emkay's checkers as it says. Say undo to take back this turn's moves.",
  "backgammon.dice_label": "Your dice",
  "backgammon.dice_screen": "On the screen",
- "backgammon.dice_real": "Real dice - you tell Emkay"
+ "backgammon.dice_real": "Real dice - you tell Emkay",
+ "backgammon.answer_seconds": "Time to think (seconds)",
+ "backgammon.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }

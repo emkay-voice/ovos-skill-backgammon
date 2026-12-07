@@ -21,5 +21,7 @@
  "backgammon.rules": "Regles • Els punts estan numerats de l'1 al 24 des del teu costat. Les teves fitxes blanques van del 24 a l'1 i surten; les vermelles de l'Emkay van al revés. Digues una jugada com de i a: 13 a 7. • Tira dos daus i mou una fitxa el que marca cada dau - o una sola fitxa tots dos. Un doble es juga quatre vegades. Fes servir els dos daus si pots. • Un punt amb dues o més fitxes de l'Emkay està tancat. Una fitxa sola pot ser menjada: va a la barra i ha de tornar a entrar - barra a 22 - abans de moure res més. • Quan totes les teves fitxes són a casa teva, punts 1 a 6, treu-les: 6 fora. El primer que treu les quinze guanya - un gammon si l'altre no n'ha tret cap. • Digues tira, o els dos números de daus de veritat. En un tauler de veritat: mou les fitxes de l'Emkay com digui. Digues desfés per retirar les jugades d'aquest torn.",
  "backgammon.dice_label": "Els teus daus",
  "backgammon.dice_screen": "A la pantalla",
- "backgammon.dice_real": "Daus de veritat - ho dius a l'Emkay"
+ "backgammon.dice_real": "Daus de veritat - ho dius a l'Emkay",
+ "backgammon.answer_seconds": "Temps per pensar (segons)",
+ "backgammon.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable."
 }
