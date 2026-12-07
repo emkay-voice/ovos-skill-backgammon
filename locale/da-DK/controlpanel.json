@@ -21,5 +21,7 @@
  "backgammon.rules": "Regler • Felterne har numrene 1 til 24 fra din side. Dine hvide brikker går fra 24 ned til 1 og ud; Emkays røde går den anden vej. Sig et træk som fra og til: 13 til 7. • Slå med to terninger og flyt en brik det antal øjne, hver terning viser - eller én brik begge. En dobbelt spilles fire gange. Brug begge terninger, hvis du kan. • Et felt med to eller flere af Emkays brikker er lukket. En enlig brik kan slås: den kommer på baren og skal ind igen - baren til 22 - før noget andet flytter. • Når alle dine brikker er i dit hjem, felt 1 til 6, spiller du dem ud: 6 ud. Den første med alle femten ude vinder - en gammon, hvis den anden ikke har nogen ude. • Sig slå, eller de to tal på rigtige terninger. På et rigtigt bræt: flyt Emkays brikker, som den siger. Sig fortryd for at tage turens træk tilbage.",
  "backgammon.dice_label": "Dine terninger",
  "backgammon.dice_screen": "På skærmen",
- "backgammon.dice_real": "Rigtige terninger - du siger til Emkay"
+ "backgammon.dice_real": "Rigtige terninger - du siger til Emkay",
+ "backgammon.answer_seconds": "Betænkningstid (sekunder)",
+ "backgammon.answer_seconds.hint": "Hvor længe der ventes stille på et svar – og lyttes uden vækkeord – før en venlig påmindelse."
 }

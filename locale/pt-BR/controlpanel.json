@@ -21,5 +21,7 @@
  "backgammon.rules": "Regras • As casas são numeradas de 1 a 24 do seu lado. Suas peças brancas vão do 24 até o 1 e saem; as vermelhas da Emkay vão ao contrário. Diga uma jogada como de e para: 13 para 7. • Jogue dois dados e ande uma peça o número de cada dado - ou uma só peça os dois. Um duplo se joga quatro vezes. Use os dois dados se puder. • Uma casa com duas ou mais peças da Emkay está fechada. Uma peça sozinha pode ser batida: vai para a barra e tem que entrar de novo - barra para 22 - antes de qualquer outra jogada. • Quando todas as suas peças estiverem em casa, casas 1 a 6, tire-as: 6 fora. O primeiro a tirar as quinze ganha - um gammon se o outro não tirou nenhuma. • Diga jogue, ou os dois números de dados de verdade. Num tabuleiro de verdade: mova as peças da Emkay como ela disser. Diga desfazer para voltar as jogadas desta vez.",
  "backgammon.dice_label": "Seus dados",
  "backgammon.dice_screen": "Na tela",
- "backgammon.dice_real": "Dados de verdade - você diz para a Emkay"
+ "backgammon.dice_real": "Dados de verdade - você diz para a Emkay",
+ "backgammon.answer_seconds": "Tempo para pensar (segundos)",
+ "backgammon.answer_seconds.hint": "Quanto tempo espera em silêncio por uma resposta – ouvindo sem palavra de ativação – antes de um lembrete gentil."
 }

@@ -21,5 +21,7 @@
  "backgammon.rules": "Règles • Les flèches sont numérotées de 1 à 24 depuis ton côté. Tes dames blanches vont de 24 jusqu'à 1 puis sortent ; les rouges d'Emkay vont dans l'autre sens. Dis un coup comme de et à : 13 à 7. • Lance deux dés et avance une dame du nombre de chaque dé - ou une seule dame les deux. Un double se joue quatre fois. Utilise les deux dés si tu peux. • Une flèche avec deux dames d'Emkay ou plus est fermée. Une dame seule peut être frappée : elle va sur la barre et doit rentrer - barre à 22 - avant tout autre coup. • Quand toutes tes dames sont dans ton jan intérieur, flèches 1 à 6, sors-les : 6 sortie. Le premier qui a sorti ses quinze dames gagne - un gammon si l'autre n'en a sorti aucune. • Dis lance, ou les deux nombres de vrais dés. Sur un vrai plateau : déplace les dames d'Emkay comme il le dit. Dis annule pour reprendre les coups de ce tour.",
  "backgammon.dice_label": "Tes dés",
  "backgammon.dice_screen": "À l'écran",
- "backgammon.dice_real": "De vrais dés - tu le dis à Emkay"
+ "backgammon.dice_real": "De vrais dés - tu le dis à Emkay",
+ "backgammon.answer_seconds": "Temps de réflexion (secondes)",
+ "backgammon.answer_seconds.hint": "Combien de temps il attend une réponse en silence – en écoutant sans mot d'activation – avant un gentil rappel."
 }

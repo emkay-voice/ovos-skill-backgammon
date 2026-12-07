@@ -21,5 +21,7 @@
  "backgammon.rules": "Regels • De punten zijn vanaf jouw kant genummerd van 1 tot 24. Jouw witte stenen gaan van 24 omlaag naar 1 en eraf; die van Emkay, rood, de andere kant op. Zeg een zet als van en naar: 13 naar 7. • Gooi twee dobbelstenen en zet een steen zoveel als elke steen aangeeft - of één steen allebei. Een dubbele speel je vier keer. Gebruik beide dobbelstenen als dat kan. • Een punt met twee of meer stenen van Emkay is dicht. Een losse steen kan geslagen worden: hij gaat op de bar en moet weer binnenkomen - bar naar 22 - voor er iets anders zet. • Staan al je stenen in je thuisbord, punten 1 tot 6, dan speel je ze eraf: 6 eraf. Wie het eerst alle vijftien eraf heeft, wint - een gammon als de ander er geen af heeft. • Zeg gooi, of de twee getallen van echte dobbelstenen. Op een echt bord: zet de stenen van Emkay zoals hij zegt. Zeg terug om de zetten van deze beurt terug te nemen.",
  "backgammon.dice_label": "Jouw dobbelstenen",
  "backgammon.dice_screen": "Op het scherm",
- "backgammon.dice_real": "Echte dobbelstenen - je zegt het tegen Emkay"
+ "backgammon.dice_real": "Echte dobbelstenen - je zegt het tegen Emkay",
+ "backgammon.answer_seconds": "Bedenktijd (seconden)",
+ "backgammon.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering."
 }

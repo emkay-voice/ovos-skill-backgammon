@@ -21,5 +21,7 @@
  "backgammon.rules": "Regole • Le punte sono numerate da 1 a 24 dal tuo lato. Le tue pedine bianche vanno da 24 giù fino a 1 e fuori; le rosse di Emkay al contrario. Di' una mossa come da e a: 13 a 7. • Tira due dadi e muovi una pedina del numero di ogni dado - o una sola pedina entrambi. Un doppio si gioca quattro volte. Usa entrambi i dadi se puoi. • Una punta con due o più pedine di Emkay è chiusa. Una pedina sola può essere colpita: va sulla barra e deve rientrare - barra a 22 - prima di ogni altra mossa. • Quando tutte le tue pedine sono nella tua casa, punte da 1 a 6, portale fuori: 6 fuori. Il primo con tutte e quindici fuori vince - un gammon se l'altro non ne ha portata fuori nessuna. • Di' tira, o i due numeri di dadi veri. Su un tavoliere vero: muovi le pedine di Emkay come dice. Di' annulla per riprendere le mosse di questo turno.",
  "backgammon.dice_label": "I tuoi dadi",
  "backgammon.dice_screen": "Sullo schermo",
- "backgammon.dice_real": "Dadi veri - lo dici a Emkay"
+ "backgammon.dice_real": "Dadi veri - lo dici a Emkay",
+ "backgammon.answer_seconds": "Tempo per pensare (secondi)",
+ "backgammon.answer_seconds.hint": "Quanto aspetta in silenzio una risposta – ascoltando senza parola di attivazione – prima di un gentile promemoria."
 }
