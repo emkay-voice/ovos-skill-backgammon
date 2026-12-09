@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#7F1D1D' width='50' height='50' style='vertical-align:bottom'/> Backgammon
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/icon.png' card_color='#7F1D1D' width='50' height='50' style='vertical-align:bottom'/> Backgammon
 
 **Backgammon against Emkay, by voice.** The points are numbered 1 to 24 from your side, for both
 players, so a move is just *"13 to 7"* – *"bar to 22"*, *"6 off"*. Say *roll*, or the two numbers you
@@ -7,7 +7,7 @@ rolled on real dice. Emkay rolls its own dice on the screen and says its moves i
 move Emkay's checkers as it says. Easy, normal or hard. Made for [Emkay](https://emkay.ai), works on
 any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Backgammon on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Backgammon on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/screenshot.png' alt='Backgammon on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-backgammon/main/screenshot-portrait.png' alt='Backgammon on a standing screen' height='300'/>
 
 ## Examples
 
