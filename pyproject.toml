@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-backgammon"
-version = "0.1.0a4"
+version = ""
 description = "Backgammon against Emkay, by voice"
 readme = "README.md"
 license = {text = "Apache-2.0"}
